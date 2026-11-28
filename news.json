@@ -1,6 +1,26 @@
 [
   {
     "source": "Spaceflight Now",
+    "date_parsed": "2026-11-28T14:05:09",
+    "date_display": "Sat, 28 Nov 2026 14:05:09 +0000",
+    "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+    "title_en": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+    "summary_en": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p.m. PST / 11:39 p.m. EST on Nov. 28 (0439 UTC on Nov...",
+    "image": "",
+    "title_ru": "Прямая трансляция: SpaceX запустит спутники для сети передачи данных Космических сил США",
+    "summary_ru": "Миссия USSF-380 станет седьмым полетом в поддержку этой группировки спутников Космических сил США. Старт ракеты Falcon 9 с базы космических сил Ванденберг запланирован во время окна, которое открывается в 20:39. Тихоокеанское стандартное время / 23:39. 28 ноября по восточному стандартному времени (04:39 UTC ноября...",
+    "title_ru_kids": "🚀 Прямая трансляция: SpaceX запустит спутники для сети передачи данных Космических сил США ✨",
+    "summary_ru_kids": "🛰️ Внимание, на связи космический радар! Миссия USSF-380 станет седьмым полетом в поддержку этой группировки спутников Космических сил США. Старт ракеты Falcon 9 с базы космических сил Ванденберг запланирован во время окна, которое открывается в 20:39. Тихоокеанское стандартное время / 23:39. 28 ноября по восточному стандартному времени (04:39 UTC ноября... 🪐 Как тебе такое космическое путешествие? В космосе абсолютная, полная тишина!",
+    "title_he": "סיקור חי: SpaceX תשגר לוויינים עבור רשת הנתונים של חיל החלל האמריקני",
+    "summary_he": "משימת USSF-380 תהיה הטיסה השביעית התומכת בקונסטלציה לוויינית זו עבור כוח החלל האמריקני. הרמת רקטת פלקון 9 מבסיס כוח החלל ונדנברג מתוכננת במהלך חלון שייפתח בשעה 20:39. PST / 23:39 EST ב-28 בנובמבר (0439 UTC בנובמבר...",
+    "title_he_kids": "🚀 סיקור חי: SpaceX תשגר לוויינים עבור רשת הנתונים של חיל החלל האמריקני ✨",
+    "summary_he_kids": "🌟 תראו מה קרה! משימת USSF-380 תהיה הטיסה השביעית התומכת בקונסטלציה לוויינית זו עבור כוח החלל האמריקני. הרמת רקטת פלקון 9 מבסיס כוח החלל ונדנברג מתוכננת במהלך חלון שייפתח בשעה 20:39. PST / 23:39 EST ב-28 בנובמבר (0439 UTC בנובמבר... 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
+    "title_en_kids": "🚀 Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network ✨",
+    "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p.m. PST / 11:39 p.m. EST on Nov. 28 (0439 UTC on Nov... 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
+    "id": 1
+  },
+  {
+    "source": "Spaceflight Now",
     "date_parsed": "2026-11-26T01:27:58",
     "date_display": "Thu, 26 Nov 2026 01:27:58 +0000",
     "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
@@ -17,7 +37,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! ההרשאה שניתנה על ידי ועדת התקשורת הפדרלית מחייבת את SpaceX לפרוס את הראשון מהלוויינים הללו עד ה-25 בנובמבר 2033. הקונסטלציה המלאה נדרשת להיות מבצעית לא יאוחר מ-25 בנובמבר 2040. 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040. 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 1
+    "id": 2
   },
   {
     "source": "Spaceflight Now",
@@ -37,7 +57,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! המשימה היא השלישית בסדרת טיסות של חיל החלל האמריקני עם ייעוד 'TH' בהגשות ציבוריות. ההמראה משטח 4E בבסיס כוח החלל ונדנברג מתוכננת במהלך חלון שנפתח בשעה 7:55 בבוקר PST (10:55 בבוקר EST / 1555 UTC). 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 SpaceX launches classified payload for the U.S. Space Force ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 2
+    "id": 3
   },
   {
     "source": "Spaceflight Now",
@@ -57,7 +77,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! משימת Leo Europe 4 היא הטיסה הרביעית של לווייני אמזון Leo על רקטת Ariane 6 והשיגור ה-16 של קבוצת הכוכבים. ההמראה מנמל החלל של אירופה בגיאנה הצרפתית התרחשה ב-8:14 בבוקר שעון קורו (6:14 בבוקר EST / 1114 UTC) בסוף חלון השיגור. 🪐 מה דעתך על המסע הזה? דרך אгב, בחלל יש שקט מוחלט לחלוטין!",
     "title_en_kids": "🚀 Arianespace launches 36 Amazon Leo sats amid rocket crunch ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window. 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ A real space suit weighs as much as a huge dog!",
-    "id": 3
+    "id": 4
   },
   {
     "source": "Spaceflight Now",
@@ -77,7 +97,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! נאס\"א הודיעה על רכישת אמצעי תחבורה מרובים לפני השטח של הירח ולחלל ה-cis-ירח כדי לעזור לבסס הבנה של מה שנדרש לביצוע בסדר היום של תוכנית בסיס הירח שלהם. 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda. 🪐 What do you think about this awesome space journey? A real space suit weighs as much as a huge dog!",
-    "id": 4
+    "id": 5
   },
   {
     "source": "Spaceflight Now",
@@ -97,7 +117,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! סיקור שיגור חי ועדכונים רצים מצוות Spaceflight Now. בין השידורים, Launch Pad משדר 24/7 בשידור חי מקייפ קנוורל. 🪐 מה דעתך על המסע הזה? חליפת חלל שוקלת כמו כלב ענקי!",
     "title_en_kids": "🚀 As it happened: NG-25 preview news teleconference ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral. 🌍 Our planet looks absolutely magical from orbit. Truly breathtaking! 📸 'Cosmos' in ancient Greek actually means 'order'!",
-    "id": 5
+    "id": 6
   },
   {
     "source": "Spaceflight Now",
@@ -117,7 +137,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! משימת NROL-136 הייתה השיגור הרביעי של השנה התומכת בקבוצת הלוויין הארכיטקטונית המתרבה של הסוכנות במסלול נמוך במסלול כדור הארץ. ההמראה ממשטח 4E בבסיס כוח החלל ונדנברג התרחש בשעה 4:23 PST (7:23 בבוקר EST / 1223 UTC). 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 SpaceX launches intelligence-gathering satellites for the National Reconnaissance Office ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The NROL-136 mission was the fourth launch of the year supporting the agency’s proliferated architecture satellite constellation in low Earth orbit. Liftoff from pad 4E at Vandenberg Space Force Base happened at 4:23 a.m. PST (7:23 a.m. EST / 1223 UTC). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ A real space suit weighs as much as a huge dog!",
-    "id": 6
+    "id": 7
   },
   {
     "source": "Spaceflight Now",
@@ -137,26 +157,6 @@
     "summary_he_kids": "🌟 תראו מה קרה! המשימה הייתה האחרונה בסדרת משימות 'R' שהוטלו על ידי חיל החלל האמריקני. ההרמה מרכב 4 מזרח אירעה ביום שישי, 20 בנובמבר בשעה 20:20. PST / 23:20 EST (0420 UTC ביום שבת, 21 בנובמבר). 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 SpaceX launches satellites for the U.S. Space Force’s data network constellation ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The mission was the latest in the series of ‘R’ missions tasked by the U.S. Space Force. Liftoff from pad 4 East happened on Friday, Nov. 20 at 8:20 p.m. PST / 11:20 p.m. EST (0420 UTC on Saturday, Nov. 21). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 7
-  },
-  {
-    "source": "Spaceflight Now",
-    "date_parsed": "2026-11-18T21:11:37",
-    "date_display": "Wed, 18 Nov 2026 21:11:37 +0000",
-    "link": "https://spaceflightnow.com/2026/11/18/vulcan-failure-investigation-focuses-on-inadequate-fuel-supply-to-booster-engines/",
-    "title_en": "Vulcan failure investigation focuses on ‘inadequate fuel supply’ to booster engines",
-    "summary_en": "United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday's launch fell short of or...",
-    "image": "",
-    "title_ru": "Расследование неисправности Vulcan сосредоточено на «недостаточной подаче топлива» в ускорительные двигатели.",
-    "summary_ru": "United Launch Alliance заявила в среду, что предварительный анализ полетных данных указывает на неадекватную подачу топлива в двигатели ее ракеты Vulcan, изготовленные Blue Origin, а не на проблему с самими двигателями, что является причиной того, что воскресный запуск не соответствовал или...",
-    "title_ru_kids": "🚀 Расследование неисправности Vulcan сосредоточено на «недостаточной подаче топлива» в ускорительные двигатели. ✨",
-    "summary_ru_kids": "🌟 Смотри, что произошло! United Launch Alliance заявила в среду, что предварительный анализ полетных данных указывает на неадекватную подачу топлива в двигатели ее ракеты Vulcan, изготовленные Blue Origin, а не на проблему с самими двигателями, что является причиной того, что воскресный запуск не соответствовал или... 🪐 Как тебе такое космическое путешествие? Космос на древнегреческом означает 'порядок'!",
-    "title_he": "חקירת כשל וולקן מתמקדת ב\"אספקת דלק לא מספקת\" למנועי מאיץ",
-    "summary_he": "United Launch Alliance אמרה ביום רביעי כי סקירה ראשונית של נתוני טיסות מצביעה על אספקה ​​לא מספקת של דלק למנועי Blue Origin של רקטת הוולקן שלה, ולא על בעיה במנועים עצמם, שכן הסיבה שהשיגור ביום ראשון לא הצליח או...",
-    "title_he_kids": "🚀 חקירת כשל וולקן מתמקדת ב\"אספקת דלק לא מספקת\" למנועי מאיץ ✨",
-    "summary_he_kids": "🌟 תראו מה קרה! United Launch Alliance אמרה ביום רביעי כי סקירה ראשונית של נתוני טיסות מצביעה על אספקה ​​לא מספקת של דלק למנועי Blue Origin של רקטת הוולקן שלה, ולא על בעיה במנועים עצמם, שכן הסיבה שהשיגור ביום ראשון לא הצליח או... 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
-    "title_en_kids": "🚀 Vulcan failure investigation focuses on ‘inadequate fuel supply’ to booster engines ✨",
-    "summary_en_kids": "🌟 Check out this cosmic event! United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday's launch fell short of or... 🪐 What do you think about this awesome space journey? 'Cosmos' in ancient Greek actually means 'order'!",
     "id": 8
   }
 ]
