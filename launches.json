@@ -1,37 +1,37 @@
 [
   {
-    "name_en": "Kinetica 1 | Unknown Payload",
-    "window_start": "2026-11-29T01:00:00Z",
-    "rocket": "Kinetica 1",
-    "pad": "South China Sea (launch location 3)",
-    "location": "Haiyang Oriental Spaceport"
-  },
-  {
-    "name_en": "Long March 6C | Unknown Payload",
-    "window_start": "2026-11-29T03:46:00Z",
-    "rocket": "Long March 6C",
-    "pad": "Launch Complex 9A",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China"
-  },
-  {
-    "name_en": "Falcon 9 Block 5 | USSF-380",
-    "window_start": "2026-11-29T04:39:00Z",
-    "rocket": "Falcon 9 Block 5",
-    "pad": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-    "name_en": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-    "window_start": "2026-11-29T15:50:00Z",
+    "name_en": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+    "window_start": "2026-11-29T15:47:23Z",
     "rocket": "Falcon 9 Block 5",
     "pad": "Space Launch Complex 40",
     "location": "Cape Canaveral SFS, FL, USA"
   },
   {
+    "name_en": "Falcon 9 Block 5 | USSF-380",
+    "window_start": "2026-11-30T02:26:00Z",
+    "rocket": "Falcon 9 Block 5",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+    "name_en": "Kinetica 1 | Unknown Payload",
+    "window_start": "2026-12-01T01:38:00Z",
+    "rocket": "Kinetica 1",
+    "pad": "South China Sea (launch location 4)",
+    "location": "Haiyang Oriental Spaceport"
+  },
+  {
     "name_en": "Kuaizhou 11 | Unknown Payload",
-    "window_start": "2026-11-30T00:00:00Z",
+    "window_start": "2026-12-02T11:48:00Z",
     "rocket": "Kuaizhou 11",
     "pad": "Launch Area 95A",
     "location": "Jiuquan Satellite Launch Center, People's Republic of China"
+  },
+  {
+    "name_en": "Falcon 9 Block 5 | NROL-132",
+    "window_start": "2026-12-02T20:30:00Z",
+    "rocket": "Falcon 9 Block 5",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA"
   }
 ]
