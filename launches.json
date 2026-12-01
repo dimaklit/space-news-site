@@ -1,12 +1,5 @@
 [
   {
-    "name_en": "Falcon 9 Block 5 | USSF-380",
-    "window_start": "2026-11-30T02:26:00Z",
-    "rocket": "Falcon 9 Block 5",
-    "pad": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
     "name_en": "Kinetica 1 | Unknown Payload",
     "window_start": "2026-12-01T01:38:00Z",
     "rocket": "Kinetica 1",
@@ -33,5 +26,12 @@
     "rocket": "Falcon 9 Block 5",
     "pad": "Space Launch Complex 40",
     "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+    "name_en": "Long March 12 | SatNet LEO Group TBD?",
+    "window_start": "2026-12-10T07:00:00Z",
+    "rocket": "Long March 12",
+    "pad": "Commercial LC-2",
+    "location": "Wenchang Space Launch Site, People's Republic of China"
   }
 ]
