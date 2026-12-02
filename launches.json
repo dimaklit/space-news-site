@@ -1,12 +1,5 @@
 [
   {
-    "name_en": "Kinetica 1 | Unknown Payload",
-    "window_start": "2026-12-01T01:38:00Z",
-    "rocket": "Kinetica 1",
-    "pad": "South China Sea (launch location 4)",
-    "location": "Haiyang Oriental Spaceport"
-  },
-  {
     "name_en": "Kuaizhou 11 | Unknown Payload",
     "window_start": "2026-12-02T11:48:00Z",
     "rocket": "Kuaizhou 11",
@@ -33,5 +26,12 @@
     "rocket": "Long March 12",
     "pad": "Commercial LC-2",
     "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+    "name_en": "Ariane 62 | Metop-SG B1",
+    "window_start": "2026-12-18T00:36:00Z",
+    "rocket": "Ariane 62",
+    "pad": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana"
   }
 ]
