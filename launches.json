@@ -1,12 +1,5 @@
 [
   {
-    "name_en": "Kuaizhou 11 | Unknown Payload",
-    "window_start": "2026-12-02T11:48:00Z",
-    "rocket": "Kuaizhou 11",
-    "pad": "Launch Area 95A",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
     "name_en": "Falcon 9 Block 5 | NROL-132",
     "window_start": "2026-12-02T20:30:00Z",
     "rocket": "Falcon 9 Block 5",
@@ -33,5 +26,12 @@
     "rocket": "Ariane 62",
     "pad": "Ariane Launch Area 4",
     "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+    "name_en": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "window_start": "2026-12-31T00:00:00Z",
+    "rocket": "Falcon 9 Block 5",
+    "pad": "Unknown Pad",
+    "location": "Cape Canaveral SFS, FL, USA"
   }
 ]
