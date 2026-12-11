@@ -1,6 +1,26 @@
 [
   {
     "source": "Spaceflight Now",
+    "date_parsed": "2026-12-11T02:11:23",
+    "date_display": "Fri, 11 Dec 2026 02:11:23 +0000",
+    "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+    "title_en": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+    "summary_en": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
+    "image": "",
+    "title_ru": "Amazon обеспечила как минимум 70 запусков неуправляемой ракеты Terran R компании Relativity",
+    "summary_ru": "Amazon заказала 28 рейсов из как минимум 70, зарезервированных для технологического гиганта. Relativity Space начнет запуск спутников Amazon Leo на своих ракетах Terran R в 2028 году.",
+    "title_ru_kids": "🚀 Amazon обеспечила как минимум 70 запусков неуправляемой ракеты Terran R компании Relativity ✨",
+    "summary_ru_kids": "🌟 Смотри, что произошло! Amazon заказала 28 рейсов из как минимум 70, зарезервированных для технологического гиганта. Relativity Space начнет запуск спутников Amazon Leo на своих ракетах Terran R в 2028 году. 🚀 Обратный отсчет окончен, полетели! Хотел бы стать командиром экипажа? ☄️ В космосе абсолютная, полная тишина!",
+    "title_he": "אמזון מאבטחת לפחות 70 שיגורים על רקטת Terran R הבלתי מוטסת של Relativity",
+    "summary_he": "אמזון הזמינה 28 טיסות מתוך לפחות 70 שמורות לענקית הטכנולוגיה. מרחב היחסות יתחיל לשגר לווייני אמזון ליאו על רקטות ה-Terran R שלה ב-2028.",
+    "title_he_kids": "🚀 אמזון מאבטחת לפחות 70 שיגורים על רקטת Terran R הבלתי מוטסת של Relativity ✨",
+    "summary_he_kids": "🌟 תראו מה קרה! אמזון הזמינה 28 טיסות מתוך לפחות 70 שמורות לענקית הטכנולוגיה. מרחב היחסות יתחיל לשגר לווייני אמזון ליאו על רקטות ה-Terran R שלה ב-2028. 🪐 מה דעתך על המסע הזה? חליפת חלל שוקלת כמו כלב ענקי!",
+    "title_en_kids": "🚀 Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket ✨",
+    "summary_en_kids": "🌟 Check out this cosmic event! Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028. 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ 'Cosmos' in ancient Greek actually means 'order'!",
+    "id": 1
+  },
+  {
+    "source": "Spaceflight Now",
     "date_parsed": "2026-12-10T02:03:43",
     "date_display": "Thu, 10 Dec 2026 02:03:43 +0000",
     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
@@ -17,7 +37,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! משימת NROL-53 תראה רקטת SpaceX Falcon 9 משגרת את המטען למסלול לאחור בשימוש נדיר. הרמה ממשטח 4E בבסיס כוח החלל ונדנברג מתוכננת במהלך חלון שנפתח בשעה 6:00 PST (9:00 EST / 1400 UTC). 🪐 מה דעתך על המסע הזה? חליפת חלל שוקלת כמו כלב ענקי!",
     "title_en_kids": "🚀 Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 1
+    "id": 2
   },
   {
     "source": "Spaceflight Now",
@@ -37,7 +57,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! התפקיד הוא המושב הראשון שנשמר לטיסה עתידית לטווח ארוך על סיפון תחנת החלל המסחרית. 🪐 מה דעתך על המסע הזה? דרך אгב, בחלל יש שקט מוחלט לחלוטין!",
     "title_en_kids": "🚀 California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station. 🪐 What do you think about this awesome space journey? Fun fact: space is completely, absolutely silent!",
-    "id": 2
+    "id": 3
   },
   {
     "source": "Spaceflight Now",
@@ -57,7 +77,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! המראה הראשית של רומן בגודל 2.4 מטר (7.9 רגל) זהה לזו של טלסקופ החלל האבל, והתמונות שלה חדות יחסית. אבל כל פריים ממכשיר השדה הרחב של 300 מגה-פיקסל מכסה יותר שמים מאשר הירח המלא - שדה ראייה לפחות פי 100 מזה של האבל, אשר... 🪐 מה דעתך על המסע הזה? דרך אгב, בחלל יש שקט מוחלט לחלוטין!",
     "title_en_kids": "🚀 First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos ✨",
     "summary_en_kids": "🌟 Check out this cosmic event! Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, whic... 🪐 What do you think about this awesome space journey? Fun fact: space is completely, absolutely silent!",
-    "id": 3
+    "id": 4
   },
   {
     "source": "Spaceflight Now",
@@ -77,7 +97,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! משימת OneWeb Launch 21 היא הראשונה ברענון של החברה של קבוצת הכוכבים הנמוכה של מסלול כדור הארץ שלה. ההמראה ממשטח 4E בבסיס כוח החלל ונדנברג מתוכננת לשעה 7:50 בבוקר PST (10:50 בבוקר EST / 1550 UTC). 🚀 הספירה לאחור הסתיימה, טסים! היית רוצה להיות המפקד של החללית הזו? ☄️ המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 4
+    "id": 5
   },
   {
     "source": "Spaceflight Now",
@@ -97,7 +117,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! זו תהיה המשימה החמישית של 2026 התומכת בקונסטלציה הנמוכה של מסלול כדור הארץ של NRO. ההמראה ממשטח 4E בבסיס כוח החלל ונדנברג מתוכננת לשעה 13:00. PST (4 אחר הצהריים EST / 2100 UTC). 🪐 מה דעתך על המסע הזה? חליפת חלל שוקלת כמו כלב ענקי!",
     "title_en_kids": "🚀 SpaceX launches intelligence-gathering satellites for the NRO ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC). 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 5
+    "id": 6
   },
   {
     "source": "Spaceflight Now",
@@ -117,7 +137,7 @@
     "summary_he_kids": "🌟 תראו מה קרה! הפלקון 9 שאג מעל מתחם שיגור החלל 40 בתחנת כוח החלל קייפ קנוורל בזמן, בשעה 7:55 בבוקר EST (1255 UTC). יחד עם שתי חלליות הדמיית המכ\"ם, נשאה הרקטה שלושה לווייני נסיעה קטנים יותר. 🪐 מה דעתך על המסע הזה? המילה 'קוסמוס' ביוונית עתיקה משמעותה 'סדר'!",
     "title_en_kids": "🚀 SpaceX launches Canadian radar-imaging satellites from Cape Canaveral ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites. 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ A real space suit weighs as much as a huge dog!",
-    "id": 6
+    "id": 7
   },
   {
     "source": "Spaceflight Now",
@@ -137,26 +157,6 @@
     "summary_he_kids": "🌟 תראו מה קרה! הרמת הפלקון 9 במשימת המקהלה של מד\"א מכרית 40 בתחנת כוח החלל קייפ קנוורל מתוכננת לשעה 7:55 בבוקר EST (1255 UTC), בפתיחת חלון של 29 דקות. 🚀 הספירה לאחור הסתיימה, טסים! היית רוצה להיות המפקד של החללית הזו? ☄️ דרך אгב, בחלל יש שקט מוחלט לחלוטין!",
     "title_en_kids": "🚀 Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral ✨",
     "summary_en_kids": "🛰️ Space radar intercept successfully decoded! Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window. 🚀 Liftoff confirmed! Would you like to be the commander of this spaceship? ☄️ Fun fact: space is completely, absolutely silent!",
-    "id": 7
-  },
-  {
-    "source": "Spaceflight Now",
-    "date_parsed": "2026-12-01T15:47:48",
-    "date_display": "Tue, 01 Dec 2026 15:47:48 +0000",
-    "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-    "title_en": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-    "summary_en": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-    "image": "",
-    "title_ru": "Немецкая компания Isar Aerospace объявляет о планах по созданию многоразовой ракеты-тяжеловеса",
-    "summary_ru": "Планируемая пусковая установка была представлена ​​одновременно с инвестициями в инфраструктуру для поддержки наращивания производства малогабаритных ракет Spectrum.",
-    "title_ru_kids": "🚀 Немецкая компания Isar Aerospace объявляет о планах по созданию многоразовой ракеты-тяжеловеса ✨",
-    "summary_ru_kids": "🌟 Смотри, что произошло! Планируемая пусковая установка была представлена ​​одновременно с инвестициями в инфраструктуру для поддержки наращивания производства малогабаритных ракет Spectrum. 🪐 Как тебе такое космическое путешествие? В космосе абсолютная, полная тишина!",
-    "title_he": "Isar Aerospace, שבסיסה בגרמניה, מכריזה על תוכניות לרקטות להרמה כבדה לשימוש חוזר",
-    "summary_he": "המשגר ​​המתוכנן נחשף לצד השקעות בתשתית כדי לתמוך בהגברת הייצור של רקטות ספקטרום המעלית הקטן של החברה.",
-    "title_he_kids": "🚀 Isar Aerospace, שבסיסה בגרמניה, מכריזה על תוכניות לרקטות להרמה כבדה לשימוש חוזר ✨",
-    "summary_he_kids": "🌟 תראו מה קרה! המשגר ​​המתוכנן נחשף לצד השקעות בתשתית כדי לתמוך בהגברת הייצור של רקטות ספקטרום המעלית הקטן של החברה. 🪐 מה דעתך על המסע הזה? דרך אгב, בחלל יש שקט מוחלט לחלוטין!",
-    "title_en_kids": "🚀 Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket ✨",
-    "summary_en_kids": "🌟 Check out this cosmic event! The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets. 🪐 What do you think about this awesome space journey? A real space suit weighs as much as a huge dog!",
     "id": 8
   }
 ]
