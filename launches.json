@@ -1,12 +1,5 @@
 [
   {
-    "name_en": "Falcon 9 Block 5 | NROL-53",
-    "window_start": "2026-12-10T14:01:00Z",
-    "rocket": "Falcon 9 Block 5",
-    "pad": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
     "name_en": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
     "window_start": "2026-12-13T00:20:00Z",
     "rocket": "Falcon 9 Block 5",
@@ -33,5 +26,12 @@
     "rocket": "Falcon 9 Block 5",
     "pad": "Space Launch Complex 40",
     "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+    "name_en": "Falcon 9 Block 5 | NROL-195",
+    "window_start": "2026-12-31T00:00:00Z",
+    "rocket": "Falcon 9 Block 5",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA"
   }
 ]
