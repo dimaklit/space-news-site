@@ -1,12 +1,5 @@
 [
   {
-    "name_en": "Kuaizhou 11 | Unknown Payload",
-    "window_start": "2026-12-21T18:28:00Z",
-    "rocket": "Kuaizhou 11",
-    "pad": "Launch Area 95A",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
     "name_en": "Starship | Starlink Group 31-3 (Starship Flight 16)",
     "window_start": "2026-12-21T21:00:00Z",
     "rocket": "Starship V3",
@@ -33,5 +26,12 @@
     "rocket": "Vega-C",
     "pad": "Ariane Launch Area 1 (ELV)",
     "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+    "name_en": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "window_start": "2026-12-23T20:02:00Z",
+    "rocket": "Falcon 9 Block 5",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA"
   }
 ]
