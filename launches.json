@@ -1,10 +1,17 @@
 [
   {
-    "name_en": "Vega-C | IRIDE 1",
-    "window_start": "2026-12-23T09:44:25Z",
-    "rocket": "Vega-C",
-    "pad": "Ariane Launch Area 1 (ELV)",
-    "location": "Guiana Space Centre, French Guiana"
+    "name_en": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+    "window_start": "2026-12-22T21:00:00Z",
+    "rocket": "Soyuz 2.1b Fregat",
+    "pad": "Unknown Pad",
+    "location": "Plesetsk Cosmodrome, Russian Federation"
+  },
+  {
+    "name_en": "Electron | LOX'd & Loaded (LOXSAT 1)",
+    "window_start": "2026-12-23T04:45:00Z",
+    "rocket": "Electron",
+    "pad": "Rocket Lab Launch Complex 1B",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
     "name_en": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -21,17 +28,10 @@
     "location": "Xichang Satellite Launch Center, People's Republic of China"
   },
   {
-    "name_en": "Long March 4B | Unknown Payload",
-    "window_start": "2026-12-26T11:32:00Z",
-    "rocket": "Long March 4B",
-    "pad": "Launch Area 94 (SLS-2 / 603)",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
-    "name_en": "Smart Dragon 3 | Unknown Payload",
-    "window_start": "2026-12-27T00:00:00Z",
-    "rocket": "Smart Dragon 3",
-    "pad": "Rizhao offshore launch location",
-    "location": "Haiyang Oriental Spaceport"
+    "name_en": "Electron | BlackSky Gen-3 7",
+    "window_start": "2026-12-26T05:15:00Z",
+    "rocket": "Electron",
+    "pad": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   }
 ]
